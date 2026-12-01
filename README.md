@@ -54,7 +54,7 @@ This repository includes the Jupyter Notebooks and practical exercises developed
 
 Geology graduate with a Master's degree in Mineral Resources and Geological Risks, developing expertise in Data Science and Data Analytics.
 
-- GitHub: [JennMichel]((https://github.com/JennMichel)
+- GitHub: [JennMichel](https://github.com/JennMichel)
 - LinkedIn: [jmmc-geologist](https://www.linkedin.com/in/jmmc-geologist/)
 
 
