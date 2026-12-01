@@ -50,8 +50,13 @@ Model performance was compared using accuracy scores and hyperparameter tuning.
 This repository includes the Jupyter Notebooks and practical exercises developed throughout the different stages of the project, from data collection to predictive modeling.
 
 ## Author
+**Jennifer Michel Morales Cisneros**
 
 Geology graduate with a Master's degree in Mineral Resources and Geological Risks, developing expertise in Data Science and Data Analytics.
+
+- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/jmmc-geologist/)
+
 
 ## Acknowledgements
 
